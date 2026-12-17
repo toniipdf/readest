@@ -3,6 +3,8 @@ name: Build Readest Android APK
 
 on:
   workflow_dispatch:
+  push:
+    branches: [unlock-local-premium-features]
 
 permissions:
   contents: read
